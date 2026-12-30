@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Automated deployment pipelines · Abiyyu Syabirin</title>
+<meta name="description" content="CI/CD pipelines, infrastructure as code and monitoring for ICareer, where I worked as DevOps.">
+<meta name="theme-color" content="#07070A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070A'/%3E%3Cpath d='M16 44V28M28 44V18M40 44V32M52 44V22' stroke='%23FF2D3D' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../#top" data-page>ABIYYU<b>.</b></a>
+    <nav aria-label="Main">
+      <a href="../#about" data-page>About</a>
+      <a href="../#projects" data-page>Projects</a>
+      <a href="../#contact" data-page>Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="head">
+    <div class="wrap">
+      <a class="back" href="../#cicd" data-page>← All projects</a>
+      <p class="year">2024 · ICareer</p>
+      <h1>Automated deployment pipelines</h1>
+      <p class="lead">CI/CD pipelines, infrastructure as code and monitoring for ICareer, where I worked as DevOps.</p>
+      <ul class="stack"><li>CI/CD</li><li>Terraform</li><li>Ansible</li><li>Monitoring</li></ul>
+    </div>
+  </div>
+
+  <div class="wrap">
+      <figure class="shot flow" role="img" aria-label="Flow: code push, CI/CD pipeline, environments, monitoring">
+      <ol>
+        <li><b>Code push</b></li>
+        <li><b>CI/CD pipeline</b><span>automatic build and deploy</span></li>
+        <li><b>Environments</b><span>provisioned with Terraform and Ansible</span></li>
+        <li><b>Monitoring</b><span>logging and issue detection</span></li>
+      </ol>
+    </figure>
+
+    <div class="body">
+      <section class="block">
+        <h2>The problem</h2>
+        <div>
+          <p>Manual deployments are slow, and small differences between environments cause errors that are hard to trace.</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2>What I did</h2>
+        <div>
+          <ul>
+            <li>Designed and implemented CI/CD pipelines that deploy code automatically and consistently across environments.</li>
+            <li>Automated infrastructure provisioning and configuration with Terraform and Ansible.</li>
+            <li>Implemented monitoring and logging to help identify and resolve problems.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="block">
+        <h2>How it works</h2>
+        <div>
+          <p>A code push starts the pipeline, which builds and deploys the code. The environments it deploys to are defined in code, so they stay consistent, and monitoring shows when something goes wrong.</p>
+        </div>
+      </section>
+      <!-- RESULTS: once you have real numbers, copy this block out of the comment and fill it in.
+      <section class="block">
+        <h2>Results</h2>
+        <div>
+          <p>Write the result here.</p>
+        </div>
+      </section>
+      -->
+    </div>
+
+    <nav class="pager" aria-label="More projects">
+      <a href="../computer-vision/" data-page><span>← Previous</span><b>Image classification and object detection</b></a>
+      <a href="../risk-spbe/" data-page><span>Next →</span><b>Risk assessment for a government e-service project</b></a>
+    </nav>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Mochamad Abiyyu Syabirin</span><a href="mailto:abiyyusyabirin@gmail.com">abiyyusyabirin@gmail.com</a></div>
+</footer>
+<script>
+/* only when opened from disk: folder links need index.html. Does nothing on GitHub Pages. */
+if(location.protocol==='file:')document.querySelectorAll('a[data-page]').forEach(function(a){a.href=a.getAttribute('href').replace(/\/(#.*)?$/,'/index.html$1')});
+</script>
+</body>
+</html>

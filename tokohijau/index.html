@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>TokoHijau financial dashboard · Abiyyu Syabirin</title>
+<meta name="description" content="An interactive Power BI scorecard that puts financial results next to their targets. Built on mockup data.">
+<meta name="theme-color" content="#07070A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070A'/%3E%3Cpath d='M16 44V28M28 44V18M40 44V32M52 44V22' stroke='%23FF2D3D' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../#top" data-page>ABIYYU<b>.</b></a>
+    <nav aria-label="Main">
+      <a href="../#about" data-page>About</a>
+      <a href="../#projects" data-page>Projects</a>
+      <a href="../#contact" data-page>Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="head">
+    <div class="wrap">
+      <a class="back" href="../#tokohijau" data-page>← All projects</a>
+      <p class="year">2024 · Financial dashboard</p>
+      <h1>TokoHijau financial dashboard</h1>
+      <p class="lead">An interactive Power BI scorecard that puts financial results next to their targets. Built on mockup data.</p>
+      <ul class="stack"><li>Power BI</li><li>Data visualization</li><li>KPI tracking</li></ul>
+    </div>
+  </div>
+
+  <div class="wrap">
+      <figure class="shot">
+      <a href="../assets/tokohijau-dashboard.webp" target="_blank" rel="noopener"><img src="../assets/tokohijau-dashboard.webp" alt="TokoHijau financial performance dashboard in Power BI showing gross transaction value, net profit margin, efficiency cost ratio and return on equity"></a>
+    </figure>
+      <p class="caption">Click the image to see it at full size.</p>
+
+    <div class="body">
+      <section class="block">
+        <h2>The problem</h2>
+        <div>
+          <p>Financial numbers are hard to judge on their own. A monthly transaction value only means something when you can see the target beside it.</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2>What I did</h2>
+        <div>
+          <ul>
+            <li>Created the financial reports used as mockup data.</li>
+            <li>Designed the dashboard and its visuals in Power BI.</li>
+            <li>Tracked performance against benchmarks and KPIs.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="block">
+        <h2>What it measures</h2>
+        <div>
+          <ul>
+            <li><b>Gross transaction value</b> per month, against a target line.</li>
+            <li><b>Net profit margin</b> and <b>return on equity</b>, each on a gauge with a target marker.</li>
+            <li><b>Efficiency cost ratio</b>, with a target of 20% or lower.</li>
+          </ul>
+          <p style="margin-top:14px">Everything can be filtered by year and branch.</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2>Reading the example</h2>
+        <div>
+          <p>The screenshot shows the Balikpapan branch in 2020. Transaction value beat its target of 350 in ten of twelve months, missing it in April (308) and September (316).</p>
+          <p>Return on equity reached 65%, above its 50% marker. Net profit margin was 39%, below its 50% marker, and the cost ratio was 28% against a 20% limit. In this example, sales are healthy and costs are the place to look first.</p>
+        </div>
+      </section>
+      <!-- RESULTS: once you have real numbers, copy this block out of the comment and fill it in.
+      <section class="block">
+        <h2>Results</h2>
+        <div>
+          <p>Write the result here.</p>
+        </div>
+      </section>
+      -->
+    </div>
+
+    <nav class="pager" aria-label="More projects">
+      <a href="../kpi-dashboard/" data-page><span>← Previous</span><b>Division KPI dashboard</b></a>
+      <a href="../speech-to-text/" data-page><span>Next →</span><b>Speech-to-text for large audio datasets</b></a>
+    </nav>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Mochamad Abiyyu Syabirin</span><a href="mailto:abiyyusyabirin@gmail.com">abiyyusyabirin@gmail.com</a></div>
+</footer>
+<script>
+/* only when opened from disk: folder links need index.html. Does nothing on GitHub Pages. */
+if(location.protocol==='file:')document.querySelectorAll('a[data-page]').forEach(function(a){a.href=a.getAttribute('href').replace(/\/(#.*)?$/,'/index.html$1')});
+</script>
+</body>
+</html>

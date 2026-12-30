@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Division KPI dashboard · Abiyyu Syabirin</title>
+<meta name="description" content="One input template and one Power BI view, replacing KPI files scattered across individual laptops.">
+<meta name="theme-color" content="#07070A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070A'/%3E%3Cpath d='M16 44V28M28 44V18M40 44V32M52 44V22' stroke='%23FF2D3D' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../#top" data-page>ABIYYU<b>.</b></a>
+    <nav aria-label="Main">
+      <a href="../#about" data-page>About</a>
+      <a href="../#projects" data-page>Projects</a>
+      <a href="../#contact" data-page>Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="head">
+    <div class="wrap">
+      <a class="back" href="../#kpi-dashboard" data-page>← All projects</a>
+      <p class="year">2026 · Banking · Operational risk</p>
+      <h1>Division KPI dashboard</h1>
+      <p class="lead">One input template and one Power BI view, replacing KPI files scattered across individual laptops.</p>
+      <ul class="stack"><li>Excel</li><li>Power BI</li><li>KPI design</li></ul>
+    </div>
+  </div>
+
+  <div class="wrap">
+      <figure class="shot flow" role="img" aria-label="Flow: Excel input template, Power Query, Power BI dashboard">
+      <ol>
+        <li><b>Excel input template</b><span>one per KPI: Control Testing, DMTL, PIR</span></li>
+        <li><b>Shared online file</b><span>entered by each group's PIC</span></li>
+        <li><b>Power BI dashboard</b><span>achievement per KPI, monthly view</span></li>
+      </ol>
+    </figure>
+
+    <div class="body">
+      <section class="block">
+        <h2>The problem</h2>
+        <div>
+          <p>Division KPI data lived on individual laptops, so nobody had a single view of progress.</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2>What I did</h2>
+        <div>
+          <ul>
+            <li>Designed the structure of the Excel input template, with one template per KPI: Control Testing, DMTL and PIR.</li>
+            <li>Defined the rules for calculating KPI achievement.</li>
+            <li>Built the Power BI dashboard with a monthly monitoring view.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="block">
+        <h2>How it works</h2>
+        <div>
+          <p>The person in charge in each group enters data into a shared online file. Because every group uses the same structure, Power BI can read the entries together and show achievement per KPI in one place.</p>
+        </div>
+      </section>
+      <!-- RESULTS: once you have real numbers, copy this block out of the comment and fill it in.
+      <section class="block">
+        <h2>Results</h2>
+        <div>
+          <p>Write the result here.</p>
+        </div>
+      </section>
+      -->
+    </div>
+
+    <nav class="pager" aria-label="More projects">
+      <a href="../attendance-dashboard/" data-page><span>← Previous</span><b>Attendance anomaly dashboard</b></a>
+      <a href="../tokohijau/" data-page><span>Next →</span><b>TokoHijau financial dashboard</b></a>
+    </nav>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Mochamad Abiyyu Syabirin</span><a href="mailto:abiyyusyabirin@gmail.com">abiyyusyabirin@gmail.com</a></div>
+</footer>
+<script>
+/* only when opened from disk: folder links need index.html. Does nothing on GitHub Pages. */
+if(location.protocol==='file:')document.querySelectorAll('a[data-page]').forEach(function(a){a.href=a.getAttribute('href').replace(/\/(#.*)?$/,'/index.html$1')});
+</script>
+</body>
+</html>

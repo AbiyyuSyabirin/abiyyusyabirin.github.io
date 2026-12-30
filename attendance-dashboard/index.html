@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Attendance anomaly dashboard · Abiyyu Syabirin</title>
+<meta name="description" content="A Power BI dashboard that helps an operational risk team spot unusual attendance and block leave records across thousands of employees.">
+<meta name="theme-color" content="#07070A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070A'/%3E%3Cpath d='M16 44V28M28 44V18M40 44V32M52 44V22' stroke='%23FF2D3D' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../#top" data-page>ABIYYU<b>.</b></a>
+    <nav aria-label="Main">
+      <a href="../#about" data-page>About</a>
+      <a href="../#projects" data-page>Projects</a>
+      <a href="../#contact" data-page>Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="head">
+    <div class="wrap">
+      <a class="back" href="../#attendance-dashboard" data-page>← All projects</a>
+      <p class="year">2026 · Banking · Operational risk</p>
+      <h1>Attendance anomaly dashboard</h1>
+      <p class="lead">A Power BI dashboard that helps an operational risk team spot unusual attendance and block leave records across thousands of employees.</p>
+      <ul class="stack"><li>Power BI</li><li>Power Query</li><li>Python</li><li>Pandas</li></ul>
+    </div>
+  </div>
+
+  <div class="wrap">
+      <figure class="shot">
+      <a href="../assets/attendance-dashboard.webp" target="_blank" rel="noopener"><img src="../assets/attendance-dashboard.webp" alt="Power BI dashboard on employee attendance anomalies, with trends and breakdowns by work unit, region and job level (names and identifiers masked)"></a>
+    </figure>
+      <p class="caption">Click the image to see it at full size.</p>
+
+    <div class="body">
+      <section class="block">
+        <h2>The problem</h2>
+        <div>
+          <p>Unusual attendance is hard to see in raw records covering thousands of employees. The team needed a reliable way to find it, see where it is concentrated and decide what to follow up on.</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2>What I did</h2>
+        <div>
+          <ul>
+            <li>Cleaned and validated the data with Python (Pandas) and Power Query, checking for duplicates and inconsistencies.</li>
+            <li>Reconciled my results against my mentor's analysis before relying on the numbers.</li>
+            <li>Built the Power BI dashboard and improved its layout with feedback from mentors and team members.</li>
+            <li>Presented the dashboard and findings to internal stakeholders.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="block">
+        <h2>Inside the dashboard</h2>
+        <div>
+          <ul>
+            <li><b>Summary cards</b> separate normal attendance from unexplained absences of more than five days and absences lasting a full month.</li>
+            <li><b>A monthly trend</b> shows whether anomalies are rising or falling.</li>
+            <li><b>Breakdowns</b> compare work units, regional groups, job levels and positions.</li>
+            <li><b>Filters and a detail table</b> take the user from the overall picture to individual records.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="block">
+        <h2>Data privacy</h2>
+        <div>
+          <p>Employee names and ID numbers in the screenshot are masked.</p>
+        </div>
+      </section>
+      <!-- RESULTS: once you have real numbers, copy this block out of the comment and fill it in.
+      <section class="block">
+        <h2>Results</h2>
+        <div>
+          <p>Write the result here.</p>
+        </div>
+      </section>
+      -->
+    </div>
+
+    <nav class="pager" aria-label="More projects">
+      <a href="../risk-spbe/" data-page><span>← Previous</span><b>Risk assessment for a government e-service project</b></a>
+      <a href="../kpi-dashboard/" data-page><span>Next →</span><b>Division KPI dashboard</b></a>
+    </nav>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Mochamad Abiyyu Syabirin</span><a href="mailto:abiyyusyabirin@gmail.com">abiyyusyabirin@gmail.com</a></div>
+</footer>
+<script>
+/* only when opened from disk: folder links need index.html. Does nothing on GitHub Pages. */
+if(location.protocol==='file:')document.querySelectorAll('a[data-page]').forEach(function(a){a.href=a.getAttribute('href').replace(/\/(#.*)?$/,'/index.html$1')});
+</script>
+</body>
+</html>
